@@ -1,8 +1,8 @@
 # PBOL_Pertemuan9_251402104_AuliaSyahfira
 
 # Tugas PPBOL 2 
-Nama            : Aulia Syahfira
-NIM             : 251402104
+- Nama            : Aulia Syahfira
+- NIM             : 251402104
 
 # 🐾 Galeri Hewan (Java Swing Desktop App)
 
