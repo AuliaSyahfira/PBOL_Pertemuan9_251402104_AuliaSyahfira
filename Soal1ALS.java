@@ -10,8 +10,8 @@ import java.awt.event.WindowAdapter;
 import java.awt.event.WindowEvent;
 import java.io.File;
 
-// Mendefinisikan class utama GaleriHewan yang mewarisi JFrame
-public class GaleriHewan extends JFrame {
+// Mendefinisikan class utama Soal1ALS yang mewarisi JFrame
+public class Soal1ALS extends JFrame {
 
     // Method utama untuk menjalankan aplikasi
     public static void main(String[] args) {
@@ -25,13 +25,13 @@ public class GaleriHewan extends JFrame {
                 // Menangkap exception jika Look and Feel gagal dimuat
                 e.printStackTrace();
             }
-            // Membuat instance dari class GaleriHewan dan menampilkannya
-            new GaleriHewan().setVisible(true);
+            // Membuat instance dari class Soal1ALS dan menampilkannya
+            new Soal1ALS().setVisible(true);
         });
     }
 
     // Konstruktor untuk menginisialisasi komponen dan properti frame
-    public GaleriHewan() {
+    public Soal1ALS() {
         // Mengatur judul jendela aplikasi menjadi "Galeri Hewan"
         setTitle("Galeri Hewan");
         // Mengatur ukuran lebar 750 piksel dan tinggi 480 piksel
@@ -218,7 +218,7 @@ public class GaleriHewan extends JFrame {
             @Override
             public void mouseClicked(MouseEvent e) {
                 // Menampilkan dialog sapaan spesifik untuk hewan yang diklik
-                JOptionPane.showMessageDialog(GaleriHewan.this,
+                JOptionPane.showMessageDialog(Soal1ALS.this,
                         namaHewan + " berkata: \"" + teksSuaraNormal + "\"",
                         "Sapa " + namaHewan,
                         JOptionPane.INFORMATION_MESSAGE);
